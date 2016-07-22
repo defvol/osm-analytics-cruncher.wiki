@@ -11,3 +11,5 @@ Run the frontend server
 
 1. `cd osm-analytics/`
 2. `npm start`.
+3. open http://localhost:3000/
+
