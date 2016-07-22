@@ -1,0 +1,3 @@
+Goal: running the backend on your computer for testing and development purposes.
+
+1. Grab a country extract from the [OSM QA](https://osmlab.github.io/osm-qa-tiles/) site.
